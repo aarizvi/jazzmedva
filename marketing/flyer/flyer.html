@@ -43,11 +43,14 @@
   .section-label { display: flex; align-items: center; gap: 0.15in; margin: 0.26in 0 0.12in; font-size: 8.5pt; letter-spacing: 0.32em; text-transform: uppercase; color: var(--bronze-deep); font-weight: 500; }
   .section-label::before, .section-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
-  .treatments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.12in; }
-  .t { background: var(--card); border: 1px solid var(--line); border-radius: 0.14in; padding: 0.14in 0.15in 0.13in; }
-  .t h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15pt; line-height: 1.05; }
-  .t p { font-size: 8.4pt; line-height: 1.4; color: var(--muted); margin-top: 0.05in; font-weight: 300; }
-  .t .meta { font-size: 7.4pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bronze-deep); margin-top: 0.07in; font-weight: 500; }
+  .treatments { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.1in; }
+  .t { background: var(--card); border: 1px solid var(--line); border-radius: 0.14in; padding: 0.12in 0.12in 0.11in; display: flex; flex-direction: column; }
+  .t.soon { background: transparent; border-style: dashed; }
+  .tag { display: inline-block; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 6pt; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, #a98166, var(--bronze-deep)); border-radius: 1in; padding: 0.02in 0.07in; margin-bottom: 0.05in; align-self: flex-start; }
+  .t.soon .tag { background: none; color: var(--bronze-deep); border: 1px solid var(--bronze); }
+  .t h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 13pt; line-height: 1.05; }
+  .t p { font-size: 7.6pt; line-height: 1.38; color: var(--muted); margin-top: 0.04in; font-weight: 300; }
+  .t .meta { font-size: 6.6pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bronze-deep); margin-top: auto; padding-top: 0.06in; font-weight: 500; }
 
   .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.12in; text-align: center; margin-top: 0.02in; }
   .why div { font-family: 'Cormorant Garamond', serif; font-size: 12.5pt; line-height: 1.2; }
@@ -93,9 +96,11 @@
     <div class="t"><h3>Botox &amp; Jeuveau</h3><p>Soften frown lines, crow’s feet and forehead creases while keeping your natural expression.</p><div class="meta">15 min · lasts 3–4 months</div></div>
     <div class="t"><h3>Lip Filler</h3><p>Smooth, balanced volume customized to your shape, with numbing for comfort.</p><div class="meta">Instant results · 6+ months</div></div>
     <div class="t"><h3>Facial Balancing</h3><p>Strategic filler for cheeks, jawline, chin and under-eyes to restore symmetry and contour.</p><div class="meta">45–60 min · 9–18 months</div></div>
-    <div class="t"><h3>SkinPen® Microneedling</h3><p>FDA-cleared collagen induction for texture, acne scars and fine lines. Ariessence PDGF available.</p><div class="meta">30 min · series of 3</div></div>
+    <div class="t"><span class="tag">New</span><h3>SkinPen® + PDGF</h3><p>Rejuvenating microneedling for texture, scars and fine lines, enhanced with Ariessence PDGF.</p><div class="meta">30 min · series of 3</div></div>
     <div class="t"><h3>The Perfect Derma Peel</h3><p>Medium-depth peel for hyperpigmentation, melasma, acne scars and dullness. Post-peel kit included.</p><div class="meta">20 min · glow in ~2 weeks</div></div>
     <div class="t"><h3>Medical Weight Loss</h3><p>Provider-supervised program with GLP-1 and tirzepatide options, labs, coaching and check-ins.</p><div class="meta">Consultation required</div></div>
+    <div class="t"><span class="tag">New</span><h3>Hormone Therapy</h3><p>HRT consultations guided by at-home DUTCH hormone testing.</p><div class="meta">Consultation &amp; labs</div></div>
+    <div class="t soon"><span class="tag">Coming soon</span><h3>Microneedling for Hair Loss</h3><p>Scalp microneedling for thinning hair. Ask to be notified.</p><div class="meta">Call or text to join the list</div></div>
   </section>
 
   <div class="section-label">Why Jazz</div>
