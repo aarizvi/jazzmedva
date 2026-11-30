@@ -16,8 +16,28 @@
   to = "/treatments/"
   status = 301
 [[redirects]]
-  from = "/services/:slug.html"
-  to = "/treatments/:slug/"
+  from = "/services/botox-jeuveau.html"
+  to = "/treatments/botox-jeuveau/"
+  status = 301
+[[redirects]]
+  from = "/services/lip-filler.html"
+  to = "/treatments/lip-filler/"
+  status = 301
+[[redirects]]
+  from = "/services/facial-balancing.html"
+  to = "/treatments/facial-balancing/"
+  status = 301
+[[redirects]]
+  from = "/services/microneedling.html"
+  to = "/treatments/microneedling/"
+  status = 301
+[[redirects]]
+  from = "/services/derma-peel.html"
+  to = "/treatments/derma-peel/"
+  status = 301
+[[redirects]]
+  from = "/services/weight-loss.html"
+  to = "/treatments/weight-loss/"
   status = 301
 [[redirects]]
   from = "/financing.html"
