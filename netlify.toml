@@ -1,0 +1,75 @@
+# Jazz Medical Aesthetics public site. Hand-written HTML/CSS/JS in website/,
+# no build step (same pattern as clubhouseos-web). The Netlify site has
+# auto-builds stopped: deploy manually from a clean checkout:
+#   netlify deploy --dir=website --prod --site 60e51394-5318-4eae-b2d2-bdbf8fd21b36
+[build]
+  publish = "website"
+
+# Old Quarto URLs -> new clean URLs (keeps search rankings, QR codes, and the
+# Cherry verification link working).
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/services.html"
+  to = "/treatments/"
+  status = 301
+[[redirects]]
+  from = "/services/botox-jeuveau.html"
+  to = "/treatments/botox-jeuveau/"
+  status = 301
+[[redirects]]
+  from = "/services/lip-filler.html"
+  to = "/treatments/lip-filler/"
+  status = 301
+[[redirects]]
+  from = "/services/facial-balancing.html"
+  to = "/treatments/facial-balancing/"
+  status = 301
+[[redirects]]
+  from = "/services/microneedling.html"
+  to = "/treatments/microneedling/"
+  status = 301
+[[redirects]]
+  from = "/services/derma-peel.html"
+  to = "/treatments/derma-peel/"
+  status = 301
+[[redirects]]
+  from = "/services/weight-loss.html"
+  to = "/treatments/weight-loss/"
+  status = 301
+[[redirects]]
+  from = "/financing.html"
+  to = "/payment-plans/"
+  status = 301
+[[redirects]]
+  from = "/about.html"
+  to = "/about/"
+  status = 301
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact/"
+  status = 301
+[[redirects]]
+  from = "https://www.jazzmedva.com/*"
+  to = "https://jazzmedva.com/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

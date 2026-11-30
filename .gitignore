@@ -21,3 +21,6 @@ Miniconda3-*.sh
 
 # Generated print files (rebuild with marketing/flyer/render.sh)
 marketing/flyer/out/
+
+# Netlify CLI local state
+.netlify/
