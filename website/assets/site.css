@@ -182,3 +182,16 @@ a.card:hover { transform: translateY(-3px); background: #fff; box-shadow: 0 22px
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* "New" badge + launch band */
+.new-badge { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 10px; border-radius: 999px; background: linear-gradient(135deg, #a98166, var(--bronze-deep)); color: #fff; font-family: var(--sans); font-style: normal; font-weight: 500; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; }
+.launch { background: linear-gradient(135deg, #2a201c, #3a2b24); color: #efe4da; border-radius: 28px; padding: 52px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 44px; align-items: center; }
+.launch h2 { color: #fbf4ee; }
+.launch .eyebrow { color: #d2b49a; }
+.launch p { color: #d8cabe; }
+.launch ul { list-style: none; padding: 0; margin: 0; }
+.launch li { padding: 12px 0; border-bottom: 1px solid rgba(210,180,154,0.22); }
+.launch li::before { content: "✦"; color: #d2b49a; margin-right: 10px; }
+.launch .btn--ghost { color: #efe4da; border-color: #d2b49a; }
+.launch .btn--ghost:hover { color: #fff; background: rgba(255,255,255,0.06); }
+@media (max-width: 860px) { .launch { grid-template-columns: 1fr; padding: 34px 26px; gap: 24px; } }
