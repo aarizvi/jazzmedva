@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jazz Medical Aesthetics Flyer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1f1714;
+    --muted: #6b5a50;
+    --bronze: #9a7458;
+    --bronze-deep: #7d5c45;
+    --champagne: #f6ece3;
+    --card: rgba(255, 255, 255, 0.55);
+    --line: rgba(154, 116, 88, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Jost', sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(ellipse 70% 45% at 100% 0%, rgba(255,255,255,0.75), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 0% 100%, rgba(232, 210, 192, 0.9), transparent 70%),
+      linear-gradient(160deg, #fbf4ee 0%, var(--champagne) 45%, #efdfd2 100%);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    overflow: hidden;
+  }
+  html { overflow: hidden; }
+  .page { overflow: hidden; }
+  .page { position: relative; width: 100%; height: 100%; padding: calc(0.55in + var(--bleed)) calc(0.6in + var(--bleed)) calc(0.45in + var(--bleed)); display: flex; flex-direction: column; }
+  .swoosh { position: absolute; inset: 0; pointer-events: none; }
+
+  header { text-align: center; position: relative; }
+  header img { width: 3.6in; display: block; margin: 0 auto; }
+  .provider { font-family: 'Cormorant Garamond', serif; font-variant: small-caps; font-size: 17pt; letter-spacing: 0.06em; margin-top: 0.08in; }
+  .where { font-size: 8.5pt; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted); margin-top: 0.04in; }
+  .rule { width: 3.4in; height: 1px; margin: 0.18in auto 0; background: linear-gradient(90deg, transparent, var(--bronze), transparent); }
+
+  .headline { text-align: center; margin-top: 0.2in; }
+  .headline h1 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 36pt; line-height: 1; }
+  .headline p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 14pt; color: var(--muted); margin-top: 0.08in; }
+
+  .section-label { display: flex; align-items: center; gap: 0.15in; margin: 0.26in 0 0.12in; font-size: 8.5pt; letter-spacing: 0.32em; text-transform: uppercase; color: var(--bronze-deep); font-weight: 500; }
+  .section-label::before, .section-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  .treatments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.12in; }
+  .t { background: var(--card); border: 1px solid var(--line); border-radius: 0.14in; padding: 0.14in 0.15in 0.13in; }
+  .t h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15pt; line-height: 1.05; }
+  .t p { font-size: 8.4pt; line-height: 1.4; color: var(--muted); margin-top: 0.05in; font-weight: 300; }
+  .t .meta { font-size: 7.4pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bronze-deep); margin-top: 0.07in; font-weight: 500; }
+
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.12in; text-align: center; margin-top: 0.02in; }
+  .why div { font-family: 'Cormorant Garamond', serif; font-size: 12.5pt; line-height: 1.2; }
+  .why small { display: block; font-family: 'Jost', sans-serif; font-size: 7.8pt; color: var(--muted); font-weight: 300; margin-top: 0.03in; letter-spacing: 0.02em; }
+
+  .qr-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; margin-top: auto; }
+  .qr-card { display: flex; gap: 0.16in; align-items: center; background: rgba(255,255,255,0.7); border: 1px solid var(--line); border-radius: 0.16in; padding: 0.16in; }
+  .qr-card img { width: 1.3in; height: 1.3in; border-radius: 0.06in; flex: none; background: #fff; }
+  .qr-card h2 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 19pt; line-height: 1.05; }
+  .qr-card ul { list-style: none; margin-top: 0.06in; }
+  .qr-card li { font-size: 8.4pt; line-height: 1.55; font-weight: 400; }
+  .qr-card li::before { content: "✓"; color: var(--bronze); margin-right: 0.06in; font-weight: 500; }
+  .pill { display: inline-block; margin-top: 0.08in; padding: 0.04in 0.14in; border-radius: 1in; background: linear-gradient(135deg, #a98166, var(--bronze-deep)); color: #fff; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 11.5pt; }
+
+  footer { margin-top: 0.18in; display: flex; justify-content: center; gap: 0.32in; font-size: 9pt; letter-spacing: 0.04em; }
+  footer span b { font-weight: 500; color: var(--bronze-deep); letter-spacing: 0.18em; font-size: 7.6pt; text-transform: uppercase; margin-right: 0.06in; }
+  .fine { font-size: 6.4pt; line-height: 1.35; color: var(--muted); text-align: center; margin-top: 0.1in; font-weight: 300; }
+</style>
+<script src="print-size.js" data-w="8.5" data-h="11"></script>
+</head>
+<body>
+<div class="page">
+  <svg class="swoosh" viewBox="0 0 850 1100" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 150 C 180 60, 260 260, 520 120 S 860 40, 880 10" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+    <path d="M-20 190 C 200 100, 300 300, 560 160 S 870 80, 880 50" fill="none" stroke="rgba(154,116,88,0.12)" stroke-width="1"/>
+    <path d="M880 960 C 700 1060, 560 900, 320 1010 S -10 1080, -20 1110" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+  </svg>
+
+  <header>
+    <img src="jazz-logo.png" alt="Jazz Medical Aesthetics">
+    <div class="provider">Sarah Rizvi, PA</div>
+    <div class="where">In-Office &amp; Concierge At-Home · Stafford, VA &amp; Surrounding Areas</div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="headline">
+    <h1>Enhance Your Natural Beauty</h1>
+    <p>Non-surgical treatments, personalized to you. In our office or in the comfort of your home.</p>
+  </section>
+
+  <div class="section-label">Signature Treatments</div>
+  <section class="treatments">
+    <div class="t"><h3>Botox &amp; Jeuveau</h3><p>Soften frown lines, crow’s feet and forehead creases while keeping your natural expression.</p><div class="meta">15 min · lasts 3–4 months</div></div>
+    <div class="t"><h3>Lip Filler</h3><p>Smooth, balanced volume customized to your shape, with numbing for comfort.</p><div class="meta">Instant results · 6+ months</div></div>
+    <div class="t"><h3>Facial Balancing</h3><p>Strategic filler for cheeks, jawline, chin and under-eyes to restore symmetry and contour.</p><div class="meta">45–60 min · 9–18 months</div></div>
+    <div class="t"><h3>SkinPen® Microneedling</h3><p>FDA-cleared collagen induction for texture, acne scars and fine lines. Ariessence PDGF available.</p><div class="meta">30 min · series of 3</div></div>
+    <div class="t"><h3>The Perfect Derma Peel</h3><p>Medium-depth peel for hyperpigmentation, melasma, acne scars and dullness. Post-peel kit included.</p><div class="meta">20 min · glow in ~2 weeks</div></div>
+    <div class="t"><h3>Medical Weight Loss</h3><p>Provider-supervised program with GLP-1 and tirzepatide options, labs, coaching and check-ins.</p><div class="meta">Consultation required</div></div>
+  </section>
+
+  <div class="section-label">Why Jazz</div>
+  <section class="why">
+    <div>17 Years as a PA<small>Primary care, emergency medicine &amp; aesthetics</small></div>
+    <div>In Office or At Home<small>Visit us, or book concierge service at home</small></div>
+    <div>Never One-Size-Fits-All<small>A plan designed for your anatomy &amp; goals</small></div>
+  </section>
+
+  <section class="qr-row">
+    <div class="qr-card">
+      <img src="qr-book.png" alt="QR code to book at jazzmedva.com">
+      <div>
+        <h2>Book Your Consultation</h2>
+        <ul><li>Browse treatments</li><li>Schedule online</li><li>jazzmedva.com</li></ul>
+        <span class="pill">Scan to book</span>
+      </div>
+    </div>
+    <div class="qr-card">
+      <img src="qr-cherry.png" alt="QR code to apply for Cherry payment plans">
+      <div>
+        <h2>Pay Over Time with Cherry</h2>
+        <ul><li>Easy to apply</li><li>Quick decision</li><li>Convenient payment plans</li></ul>
+        <span class="pill">Scan to apply</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span><b>Call</b>(716) 807-4787</span>
+    <span><b>Email</b>srizvi@jazzmedva.com</span>
+    <span><b>Instagram</b>@jazzmedicalaesthetics</span>
+  </footer>
+  <p class="fine">Payment options through Cherry Technologies Inc. are issued by its financing partners; approval and terms subject to eligibility. Individual results vary. All treatments require a consultation with a licensed provider.</p>
+</div>
+</body>
+</html>

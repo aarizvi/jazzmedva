@@ -20,6 +20,7 @@ website:
           - services/microneedling.qmd
           - services/derma-peel.qmd
           - services/weight-loss.qmd
+      - financing.qmd
       - about.qmd
       - contact.qmd
   navbar:
@@ -30,6 +31,8 @@ website:
         text: Home
       - href: services.qmd
         text: Treatments
+      - href: financing.qmd
+        text: Payment Plans
       - href: about.qmd
         text: About
       - href: contact.qmd
@@ -64,6 +67,8 @@ format:
     fontsize: 1.1em
     linestretch: 1.7
     link-external-newwindow: true
+    include-after-body:
+      - _includes/cherry-floating.html
     include-in-header:
       - text: |
           <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">

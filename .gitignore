@@ -4,3 +4,20 @@
 .Ruserdata
 
 /.quarto/
+bank_statements/
+.DS_Store
+
+# Private financial data: never commit (this repo is public)
+*.CSV
+*.csv
+*statements*
+
+# Local scratch / tool output
+.log
+digest.txt
+ref_start
+*.Rproj
+Miniconda3-*.sh
+
+# Generated print files (rebuild with marketing/flyer/render.sh)
+marketing/flyer/out/
