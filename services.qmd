@@ -17,3 +17,5 @@ Explore our signature treatments below. Click each service to learn more:
 :::
 
 [<i class="fas fa-calendar-alt"></i> Book a Consultation](#){.btn .btn-primary}
+
+[<i class="fas fa-credit-card"></i> Payment Plans with Cherry](financing.qmd){.btn .btn-outline-primary}
